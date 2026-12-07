@@ -1,0 +1,12 @@
+{
+  "name": "My Voice My Choices Community Support",
+  "short_name": "MVMC",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#044458",
+  "background_color": "#faf7f0",
+  "display": "browser",
+  "start_url": "./"
+}
